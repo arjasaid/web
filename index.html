@@ -1,371 +1,331 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasa Web Aplikasi - www.jasawebapp.com</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
 
-  <head>
-
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="">
-    <meta name="author" content="">
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&display=swap" rel="stylesheet">
-
-    <title>Jasa Web Aplikasi</title>
-
-
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" type="text/css" href="assets/css/bootstrap.min.css">
-
-    <link rel="stylesheet" type="text/css" href="assets/css/font-awesome.css">
-
-    <link rel="stylesheet" href="assets/css/templatemo-hexashop.css">
-
-    <link rel="stylesheet" href="assets/css/owl-carousel.css">
-
-    <link rel="stylesheet" href="assets/css/lightbox.css">
-<!--
-
-TemplateMo 571 Hexashop
-
-https://templatemo.com/tm-571-hexashop
-
--->
-    </head>
-    
-    <body>
-    
-    <!-- ***** Preloader Start ***** -->
-    <div id="preloader">
-        <div class="jumper">
-            <div></div>
-            <div></div>
-            <div></div>
-        </div>
-    </div>  
-    <!-- ***** Preloader End ***** -->
-    
-    
-    <!-- ***** Header Area Start ***** -->
-    <header class="header-area header-sticky">
-        <div class="container">
-            <div class="row">
-                <div class="col-12">
-                    <nav class="main-nav">
-                        <!-- ***** Logo Start ***** -->
-                        <a href="index.html" class="logo">
-                            <img src="assets/gambar/logojwa.png">
-                        </a>
-                        <!-- ***** Logo End ***** -->
-                        <!-- ***** Menu Start ***** -->
-                        <ul class="nav">
-                            <li class="scroll-to-section"><a href="#top" class="active">Home</a></li>
-                            <li class="submenu">
-                                <a href="javascript:;">Pages</a>
-                                <ul>
-                                    <li><a href="about.html">About Us</a></li>
-                                    <li><a href="products.html">Products</a></li>
-                                    <li><a href="single-product.html">Single Product</a></li>
-                                    <li><a href="contact.html">Contact Us</a></li>
-                                </ul>
-                            </li>
-                            <li class="submenu">
-                                <a href="javascript:;">Features</a>
-                                <ul>
-                                    <li><a href="#">Features Page 1</a></li>
-                                    <li><a href="#">Features Page 2</a></li>
-                                    <li><a href="#">Features Page 3</a></li>
-                                    <li><a rel="nofollow" href="https://templatemo.com/page/4" target="_blank">Template Page 4</a></li>
-                                </ul>
-                            </li>
-                            <li class="scroll-to-section"><a href="#explore">Explore</a></li>
-                        </ul>        
-                        <a class='menu-trigger'>
-                            <span>Menu</span>
-                        </a>
-                        <!-- ***** Menu End ***** -->
-                    </nav>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="brand">
+                <div class="logo-wrapper">
+                    <img src="images/logo-jwa.png" alt="Logo Jasa Web Aplikasi" class="logo">
                 </div>
+                <div class="brand-text">
+                    <span class="brand-name">Jasa Web Aplikasi</span>
+                    <span class="brand-domain">www.jasawebapp.com</span>
+                </div>
+            </a>
+
+            <div class="nav-right">
+                <nav class="nav-links" id="navLinks">
+                    <a href="#tentang" onclick="closeMenu()">Tentang Kami</a>
+                    <a href="#layanan" onclick="closeMenu()">Layanan</a>
+                    <a href="#portofolio" onclick="closeMenu()">Portofolio</a>
+                    <a href="https://wa.me/6285649014139?text=Halo%20Jasa%20Web%20Aplikasi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20Website%20%2F%20Aplikasi%20Mobile%20%2F%20Aplikasi%20Desktop." target="_blank" class="btn-nav">
+                        Hubungi Kami
+                    </a>
+                </nav>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
     </header>
-    <!-- ***** Header Area End ***** -->
 
-   
-    <!-- ***** Explore Area Starts ***** -->
-    <section class="section" id="explore">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-6">
-                    <div class="left-content">
-                        <h2>Explore Our Products</h2>
-                        <span>You are allowed to use this HexaShop HTML CSS template. You can feel free to modify or edit this layout. You can convert this template as any kind of ecommerce CMS theme as you wish.</span>
-                        <div class="quote">
-                            <i class="fa fa-quote-left"></i><p>You are not allowed to redistribute this template ZIP file on any other website.</p>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="hero-glow"></div>
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <div class="badge">
+                    <span class="dot"></span> www.jasawebapp.com
+                </div>
+                <h1>Solusi Digital Modern untuk Transformasi Bisnis Anda</h1>
+                <p>Kami membantu UMKM, startup, dan perusahaan membangun website profesional, aplikasi mobile (Android/iOS), aplikasi desktop, hingga sistem informasi kustom yang cepat, aman, dan skalabel.</p>
+                <div class="hero-buttons">
+                    <a href="https://wa.me/6285649014139?text=Halo%20Jasa%20Web%20Aplikasi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20Website%20%2F%20Aplikasi%20Mobile%20%2F%20Aplikasi%20Desktop." target="_blank" class="btn-primary">
+                        Konsultasi Gratis via WhatsApp
+                    </a>
+                    <a href="#layanan" class="btn-secondary">Lihat Layanan</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <strong>100+</strong>
+                        <span>Proyek Selesai</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>99%</strong>
+                        <span>Klien Puas</span>
+                    </div>
+                    <div class="stat-item">
+                        <strong>24/7</strong>
+                        <span>Dukungan Teknis</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Visual Mockup Device & Logo -->
+            <div class="hero-visual">
+                <div class="mockup-laptop">
+                    <div class="laptop-topbar">
+                        <span></span><span></span><span></span>
+                        <div class="laptop-url">https://www.jasawebapp.com</div>
+                    </div>
+                    <div class="laptop-screen">
+                        <div class="screen-header">
+                            <img src="images/logo-jwa.png" alt="Logo JWA">
+                            <div>
+                                <h4>Jasa Web Aplikasi</h4>
+                                <p>Web • Mobile • Desktop Solutions</p>
+                            </div>
                         </div>
-                        <p>There are 5 pages included in this HexaShop Template and we are providing it to you for absolutely free of charge at our TemplateMo website. There are web development costs for us.</p>
-                        <p>If this template is beneficial for your website or business, please kindly <a rel="nofollow" href="https://paypal.me/templatemo" target="_blank">support us</a> a little via PayPal. Please also tell your friends about our great website. Thank you.</p>
-                        <div class="main-border-button">
-                            <a href="products.html">Discover More</a>
+                        <div class="screen-bars">
+                            <div class="bar bar-1"></div>
+                            <div class="bar bar-2"></div>
+                        </div>
+                        <div class="screen-cards">
+                            <div class="mini-card">
+                                <span class="mini-dot blue"></span>
+                                <strong>Web App</strong>
+                            </div>
+                            <div class="mini-card">
+                                <span class="mini-dot green"></span>
+                                <strong>Android / iOS</strong>
+                            </div>
+                            <div class="mini-card">
+                                <span class="mini-dot purple"></span>
+                                <strong>Desktop POS</strong>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="col-lg-6">
-                    <div class="right-content">
-                        <div class="row">
-                            <div class="col-lg-6">
-                                <div class="leather">
-                                    <h4>Leather Bags</h4>
-                                    <span>Latest Collection</span>
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="first-image">
-                                    <img src="assets/images/explore-image-01.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="second-image">
-                                    <img src="assets/images/explore-image-02.jpg" alt="">
-                                </div>
-                            </div>
-                            <div class="col-lg-6">
-                                <div class="types">
-                                    <h4>Different Types</h4>
-                                    <span>Over 304 Products</span>
-                                </div>
-                            </div>
+
+                <!-- Floating Mobile Mockup -->
+                <div class="mockup-phone">
+                    <div class="phone-notch"></div>
+                    <div class="phone-body">
+                        <img src="images/logo-jwa.png" alt="JWA Mobile">
+                        <span>JWA Mobile</span>
+                        <div class="phone-pill">Siap Online 24/7</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section id="layanan" class="section pattern-bg">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Layanan Unggulan</span>
+                <h2>Layanan Kami</h2>
+                <p>Solusi pengembangan perangkat lunak berbasis Web, Mobile, dan Desktop</p>
+            </div>
+            <div class="grid-cards">
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                    </div>
+                    <h3>Jasa Buat Website</h3>
+                    <p>Pembuatan website profesional mulai dari Company Profile, Landing Page, hingga Portal Berita dengan desain modern, cepat, dan SEO-friendly.</p>
+                </div>
+
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Jasa Buat Aplikasi Mobile (Android / iOS)</h3>
+                    <p>Pengembangan aplikasi mobile berbasis Android dan iOS menggunakan pendekatan Native maupun Cross-Platform (Flutter/React Native) yang responsif dan kaya fitur.</p>
+                </div>
+
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Jasa Buat Aplikasi Desktop</h3>
+                    <p>Pembuatan aplikasi desktop khusus (Windows/macOS/Linux) untuk kebutuhan sistem kasir (POS), manajemen inventaris, ERP, maupun software operasional kantor.</p>
+                </div>
+
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+                    </div>
+                    <h3>Toko Online & E-Commerce</h3>
+                    <p>Platform jual beli online lengkap dengan integrasi payment gateway, ongkos kirim otomatis, dan manajemen pesanan.</p>
+                </div>
+
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+                    </div>
+                    <h3>Sistem Informasi & Web App Kustom</h3>
+                    <p>Sistem manajemen internal perusahaan, HRIS, klinik, sekolah, atau sistem kustom lainnya yang disesuaikan dengan alur kerja bisnis Anda.</p>
+                </div>
+
+                <div class="card service-card">
+                    <div class="icon-box">
+                        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                    </div>
+                    <h3>Maintenance & Pengembangan API</h3>
+                    <p>Perawatan server, optimasi kecepatan, keamanan sistem, serta integrasi API pihak ketiga agar sistem tetap stabil.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tentang Kami -->
+    <section id="tentang" class="section bg-slate">
+        <div class="container about-grid">
+            <div class="about-logo-card">
+                <div class="logo-ring">
+                    <img src="images/logo-jwa.png" alt="Logo JWA">
+                </div>
+                <h3>Jasa Web Aplikasi</h3>
+                <span>www.jasawebapp.com</span>
+            </div>
+            <div class="about-text">
+                <span class="section-tag">Tentang Perusahaan</span>
+                <h2>Mengapa Memilih Jasa Web Aplikasi?</h2>
+                <p>Di era digital saat ini, kehadiran online yang kuat dan sistem kerja yang terotomatisasi adalah kunci pertumbuhan bisnis. <strong>Jasa Web Aplikasi</strong> hadir sebagai mitra teknologi terpercaya Anda untuk kebutuhan Website, Aplikasi Mobile, maupun Desktop.</p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="check-badge">✓</span>
+                        <div>
+                            <strong>Desain Modern & Responsif</strong>
+                            <p>Tampilan elegan yang optimal diakses dari desktop, tablet, maupun smartphone.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-badge">✓</span>
+                        <div>
+                            <strong>Arsitektur Cepat & Skalabel</strong>
+                            <p>Dibangun dengan teknologi terbaru sehingga mudah dikembangkan seiring pertumbuhan bisnis.</p>
+                        </div>
+                    </div>
+                    <div class="feature-item">
+                        <span class="check-badge">✓</span>
+                        <div>
+                            <strong>Garansi & Dukungan Penuh</strong>
+                            <p>Pendampingan penggunaan serta garansi pemeliharaan sistem setelah proyek selesai.</p>
                         </div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- ***** Explore Area Ends ***** -->
 
-    <!-- ***** Social Area Starts ***** -->
-    <section class="section" id="social">
+    <!-- Portofolio -->
+    <section id="portofolio" class="section pattern-bg">
         <div class="container">
-            <div class="row">
-                <div class="col-lg-12">
-                    <div class="section-heading">
-                        <h2>Social Media</h2>
-                        <span>Details to details is what makes Hexashop different from the other themes.</span>
-                    </div>
-                </div>
+            <div class="section-header">
+                <span class="section-tag">Karya Kami</span>
+                <h2>Portofolio Pilihan</h2>
+                <p>Beberapa proyek sistem dan aplikasi yang telah kami kerjakan</p>
             </div>
-        </div>
-        <div class="container">
-            <div class="row images">
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>Fashion</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-01.jpg" alt="">
+            <div class="grid-cards">
+                <div class="card portfolio-card">
+                    <div class="portfolio-banner">
+                        <img src="images/logo-jwa.png" alt="JWA Project">
+                        <span class="tag">Web Application</span>
+                    </div>
+                    <div class="portfolio-body">
+                        <h3>Sistem Informasi Manajemen Klinik</h3>
+                        <p>Sistem pendaftaran pasien, rekam medis elektronik, dan integrasi apotek terpadu.</p>
+                        <div class="tech-stack">Node.js • Express • PostgreSQL</div>
                     </div>
                 </div>
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>New</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-02.jpg" alt="">
+
+                <div class="card portfolio-card">
+                    <div class="portfolio-banner">
+                        <img src="images/logo-jwa.png" alt="JWA Project">
+                        <span class="tag">Company Profile</span>
+                    </div>
+                    <div class="portfolio-body">
+                        <h3>Portal Korporat PT Maju Bersama</h3>
+                        <p>Website profil perusahaan interaktif dengan katalog produk dan formulir penawaran otomatis.</p>
+                        <div class="tech-stack">HTML5 • Modern UI • SEO</div>
                     </div>
                 </div>
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>Brand</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-03.jpg" alt="">
+
+                <div class="card portfolio-card">
+                    <div class="portfolio-banner">
+                        <img src="images/logo-jwa.png" alt="JWA Project">
+                        <span class="tag">Desktop & Mobile POS</span>
                     </div>
-                </div>
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>Makeup</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-04.jpg" alt="">
-                    </div>
-                </div>
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>Leather</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-05.jpg" alt="">
-                    </div>
-                </div>
-                <div class="col-2">
-                    <div class="thumb">
-                        <div class="icon">
-                            <a href="http://instagram.com">
-                                <h6>Bag</h6>
-                                <i class="fa fa-instagram"></i>
-                            </a>
-                        </div>
-                        <img src="assets/images/instagram-06.jpg" alt="">
+                    <div class="portfolio-body">
+                        <h3>Aplikasi Kasir & Stok Multi-Cabang</h3>
+                        <p>Aplikasi kasir desktop dan monitoring laporan penjualan real-time via smartphone.</p>
+                        <div class="tech-stack">Electron • Android • Cloud Sync</div>
                     </div>
                 </div>
             </div>
         </div>
     </section>
-    <!-- ***** Social Area Ends ***** -->
 
-    <!-- ***** Subscribe Area Starts ***** -->
-    <div class="subscribe">
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-8">
-                    <div class="section-heading">
-                        <h2>By Subscribing To Our Newsletter You Can Get 30% Off</h2>
-                        <span>Details to details is what makes Hexashop different from the other themes.</span>
-                    </div>
-                    <form id="subscribe" action="" method="get">
-                        <div class="row">
-                          <div class="col-lg-5">
-                            <fieldset>
-                              <input name="name" type="text" id="name" placeholder="Your Name" required="">
-                            </fieldset>
-                          </div>
-                          <div class="col-lg-5">
-                            <fieldset>
-                              <input name="email" type="text" id="email" pattern="[^ @]*@[^ @]*" placeholder="Your Email Address" required="">
-                            </fieldset>
-                          </div>
-                          <div class="col-lg-2">
-                            <fieldset>
-                              <button type="submit" id="form-submit" class="main-dark-button"><i class="fa fa-paper-plane"></i></button>
-                            </fieldset>
-                          </div>
-                        </div>
-                    </form>
+    <!-- Call to Action (CTA) -->
+    <section class="cta-section">
+        <div class="hero-bg-grid"></div>
+        <div class="container cta-container">
+            <img src="images/logo-jwa.png" alt="Logo JWA" class="cta-logo">
+            <h2>Siap Mewujudkan Website atau Aplikasi Impian Anda?</h2>
+            <p>Diskusikan kebutuhan proyek Anda bersama tim kami sekarang juga.</p>
+            <a href="https://wa.me/6285649014139?text=Halo%20Jasa%20Web%20Aplikasi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20Website%20%2F%20Aplikasi%20Mobile%20%2F%20Aplikasi%20Desktop." target="_blank" class="btn-primary btn-lg">
+                Chat WhatsApp: 0856-4901-4139
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <div class="logo-wrapper">
+                    <img src="images/logo-jwa.png" alt="Logo JWA" class="logo-footer">
                 </div>
-                <div class="col-lg-4">
-                    <div class="row">
-                        <div class="col-6">
-                            <ul>
-                                <li>Store Location:<br><span>Sunny Isles Beach, FL 33160, United States</span></li>
-                                <li>Phone:<br><span>010-020-0340</span></li>
-                                <li>Office Location:<br><span>North Miami Beach</span></li>
-                            </ul>
-                        </div>
-                        <div class="col-6">
-                            <ul>
-                                <li>Work Hours:<br><span>07:30 AM - 9:30 PM Daily</span></li>
-                                <li>Email:<br><span>info@company.com</span></li>
-                                <li>Social Media:<br><span><a href="#">Facebook</a>, <a href="#">Instagram</a>, <a href="#">Behance</a>, <a href="#">Linkedin</a></span></li>
-                            </ul>
-                        </div>
-                    </div>
+                <div>
+                    <strong>Jasa Web Aplikasi</strong>
+                    <p>www.jasawebapp.com</p>
                 </div>
             </div>
-        </div>
-    </div>
-    <!-- ***** Subscribe Area Ends ***** -->
-    
-    <!-- ***** Footer Start ***** -->
-    <footer>
-        <div class="container">
-            <div class="row">
-                <div class="col-lg-3">
-                    <h4>Shopping &amp; Categories</h4>
-                    <ul>
-                        <li><a href="#">Men’s Shopping</a></li>
-                        <li><a href="#">Women’s Shopping</a></li>
-                        <li><a href="#">Kid's Shopping</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h4>Shopping &amp; Categories</h4>
-                    <ul>
-                        <li><a href="#">Men’s Shopping</a></li>
-                        <li><a href="#">Women’s Shopping</a></li>
-                        <li><a href="#">Kid's Shopping</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h4>Useful Links</h4>
-                    <ul>
-                        <li><a href="#">Homepage</a></li>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Help</a></li>
-                        <li><a href="#">Contact Us</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-3">
-                    <h4>Help &amp; Information</h4>
-                    <ul>
-                        <li><a href="#">Help</a></li>
-                        <li><a href="#">FAQ's</a></li>
-                        <li><a href="#">Shipping</a></li>
-                        <li><a href="#">Tracking ID</a></li>
-                    </ul>
-                </div>
-                <div class="col-lg-12">
-                    <div class="under-footer">
-                        <p>Copyright © 2026 Jasa Web Aplikasi. All Rights Reserved. </p>
-                       
-                    </div>
-                </div>
+            <div class="footer-contact">
+                <p>WhatsApp: <a href="https://wa.me/6285649014139" target="_blank">0856-4901-4139</a></p>
+                <p>&copy; <span id="currentYear">2026</span> Jasa Web Aplikasi. All rights reserved.</p>
             </div>
         </div>
     </footer>
-    
 
-    <!-- jQuery -->
-    <script src="assets/js/jquery-2.1.0.min.js"></script>
-
-    <!-- Bootstrap -->
-    <script src="assets/js/popper.js"></script>
-    <script src="assets/js/bootstrap.min.js"></script>
-
-    <!-- Plugins -->
-    <script src="assets/js/owl-carousel.js"></script>
-    <script src="assets/js/accordions.js"></script>
-    <script src="assets/js/datepicker.js"></script>
-    <script src="assets/js/scrollreveal.min.js"></script>
-    <script src="assets/js/waypoints.min.js"></script>
-    <script src="assets/js/jquery.counterup.min.js"></script>
-    <script src="assets/js/imgfix.min.js"></script> 
-    <script src="assets/js/slick.js"></script> 
-    <script src="assets/js/lightbox.js"></script> 
-    <script src="assets/js/isotope.js"></script> 
-    
-    <!-- Global Init -->
-    <script src="assets/js/custom.js"></script>
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6285649014139?text=Halo%20Jasa%20Web%20Aplikasi%2C%20saya%20ingin%20berkonsultasi%20mengenai%20pembuatan%20Website%20%2F%20Aplikasi%20Mobile%20%2F%20Aplikasi%20Desktop." target="_blank" class="floating-wa" title="Chat WhatsApp">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+        <span class="wa-label">WhatsApp Kami</span>
+    </a>
 
     <script>
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
 
-        $(function() {
-            var selectedClass = "";
-            $("p").click(function(){
-            selectedClass = $(this).attr("data-rel");
-            $("#portfolio").fadeTo(50, 0.1);
-                $("#portfolio div").not("."+selectedClass).fadeOut();
-            setTimeout(function() {
-              $("."+selectedClass).fadeIn();
-              $("#portfolio").fadeTo(50, 1);
-            }, 500);
-                
-            });
-        });
+        function toggleMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const toggleBtn = document.getElementById('menuToggle');
+            navLinks.classList.toggle('active');
+            toggleBtn.classList.toggle('open');
+        }
 
+        function closeMenu() {
+            const navLinks = document.getElementById('navLinks');
+            const toggleBtn = document.getElementById('menuToggle');
+            navLinks.classList.remove('active');
+            toggleBtn.classList.remove('open');
+        }
     </script>
 
-  </body>
+</body>
 </html>
